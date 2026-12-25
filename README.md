@@ -2,7 +2,7 @@
 
 ## Ali Rıza Temel
 
-I build tools for exploring Borsa Istanbul data and experiment with AI-assisted game development.
+I focus on designing the right abstractions and layers for each problem.
 
 ### Selected projects
 

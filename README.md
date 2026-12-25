@@ -8,10 +8,8 @@ I focus on designing the right abstractions and layers for each problem.
 
 | Project | What it does |
 | :--- | :--- |
+| [**Agentic Game Factory**](https://github.com/alirizatemel/agentic-game-factory) | Prototypes a game production workflow that sends tasks to a human reviewer. |
 | [**FinSight Hub**](https://github.com/alirizatemel/finsight-hub) | Turns Fintables Excel exports into interactive dashboards for exploring companies listed on Borsa Istanbul. |
-| [**BIST Crawler**](https://github.com/alirizatemel/bist-crawler) | Downloads daily market data directly from Borsa Istanbul. |
-
-**On the side** · I’m experimenting with [Agentic Game Factory](https://github.com/alirizatemel/agentic-game-factory), a prototype for routing game production tasks through human review.
 
 ---
 

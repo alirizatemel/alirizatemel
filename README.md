@@ -1,4 +1,4 @@
-<img src="./assets/prism.png" width="100%" alt="Build a co-op game my friends can join from a browser. A glass prism splits the request into C#, JavaScript and Docker, bringing two explorers together on a floating island." />
+<img src="./assets/layers-lowercase.svg" width="100%" alt="abstractions &amp; layers — Light travels through a glass prism, linking C#, JavaScript and Docker to a game world and a robotic assembly line." />
 
 ## Ali Rıza Temel
 

@@ -1,4 +1,6 @@
-<img src="./assets/flux.svg" width="100%" alt="Ali Rıza Temel — Software Developer" />
+<img src="./assets/orchestrator.png" width="100%" alt="A typewriter feeds a prompt into an orchestrator that produces C#, JavaScript, Docker containers and games." />
+
+## Ali Rıza Temel
 
 I build tools for exploring Borsa Istanbul data and experiment with AI-assisted game development.
 

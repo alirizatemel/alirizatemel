@@ -1,4 +1,4 @@
-<img src="./assets/orchestrator.png" width="100%" alt="A typewriter feeds a prompt into an orchestrator that produces C#, JavaScript, Docker containers and games." />
+<img src="./assets/prism.png" width="100%" alt="Build a co-op game my friends can join from a browser. A glass prism splits the request into C#, JavaScript and Docker, bringing two explorers together on a floating island." />
 
 ## Ali Rıza Temel
 
